@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ain console/ain console.csproj" />
+  <Project Path="ain console.Tests/ain console.Tests.csproj" />
+  <Project Path="ain console.Benchmarks/ain console.Benchmarks.csproj" />
+</Solution>

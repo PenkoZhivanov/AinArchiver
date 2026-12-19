@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>ain_console.Benchmarks</RootNamespace>
+    <AssemblyName>ain console.Benchmarks</AssemblyName>
+    <PackageId>ain-console.benchmarks</PackageId>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ain console\ain console.csproj" />
+  </ItemGroup>
+</Project>
